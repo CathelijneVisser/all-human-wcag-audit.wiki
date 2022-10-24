@@ -26,46 +26,46 @@
 <h3>Goede dingen:</h3>
 
 <li>[aria-hidden="true"] is not present on the document <body></li>
-<p><br></p>
+<p>-Screen-readers kunnen hierdoor elementen niet meer zien.</p>
 
 <li>[aria-*] attributes have valid values</li>
-<p><br></p>
+<p>De variable zijn goed gespeld en kloppen.</p>
 
 <li>[aria-*] attributes are valid and not misspelled</li>
-<p><br></p>
+<p>-De attributen zijn goed gespeld en kloppen.</p>
 
 <li>[aria-*] ARIA IDs are unique</li>
-<p><br></p>
+<p>-Alle ids zijn uniek, hierdoor wordt niks overgeslagen.</p>
 
 <li>[user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5.</li>
-<p><br></p>
+<p>-Inzoomen is niet uitgeschakeld, dit is fijn voor mensen die slecht zicht hebben.</p>
 
 <li>[aria-hidden="true"] elements do not contain focusable descendents</li>
-<p><br></p>
+<p>-Er zijn geen elementen die je nodig hebt voor de site binnen een element dat de screen-reader niet kan zien.</p>
 
 <li>The page contains a heading, skip link, or landmark region</li>
-<p><br></p>
+<p>-Je kan naar een volgend deel van de site skippen met het toetsenbord zodat je niet steeds hetzelfde hoort.</p>
 
 <li>Document has a <title> element</li>
-<p><br></p>
+<p>-De titel van de pagina is belangrijk want dan weet de gebruiker al een beetje wat er voor zich staat en het zorgt ervoor dat je site makelijker te vinden is voor google.</p>
 
 <li>[id] attributes on active, focusable elements are unique</li>
-<p><br></p>
+<p>-Als je op een element staat zit de focus alleen op dat element en nergens anders.</p>
 
 <li><html> element has a [lang] attribute</li>
-<p><br></p>
+<p>-De screen-reader weet nu dat de taal nederlands is, anders pakt de screen-reader de standaard taal die de gebruiker heeft ingesteld.</p>
 
 <li><html> element has a valid value for its [lang] attribute</li>
-<p><br></p>
+<p>-De variabele klopt en is juist gespeld.</p>
 
 <li>Lists contain only <li> elements and script supporting elements (<script> and <template>).</li>
-<p><br></p>
+<p>-De lijst is op de juiste manier gemaakt zodat screen-readers het goed voorlezen.</p>
 
 <li>List items (<li>) are contained within <ul> or <ol> parent elements</li>
-<p><br></p>
+<p>-De lijst items zitten in een lijst element waardoor een screen-reader weet dat het om een lijst gaat.</p>
 
 <li>No element has a [tabindex] value greater than 0</li>
-<p><br></p>
+<p>-Dit zorgt ervoor dat de navigatie door middel van tab goed gaat.</p>
 
 <li>Heading elements appear in a sequentially-descending order</li>
-<p><br></p>
+<p>-De grootte gaat een een ordelijke manier dit maakt het makelijker om de pagina te navigeren en te begrijpen.</p>
