@@ -12,16 +12,16 @@
 
 
 <h3>Goede dingen:</h3>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li>[aria-hidden="true"] is not present on the document <body></li>
+<li>[aria-*] attributes have valid values</li>
+<li>[aria-*] attributes are valid and not misspelled</li>
+<li>[user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5.</li>
+<li>[aria-hidden="true"] elements do not contain focusable descendents</li>
+<li>The page contains a heading, skip link, or landmark region</li>
+<li>Document has a <title> element</li>
+<li>[id] attributes on active, focusable elements are unique</li>
+<li><html> element has a [lang] attribute</li>
+<li><html> element has a valid value for its [lang] attribute</li>
+<li>Lists contain only <li> elements and script supporting elements (<script> and <template>).</li>
+<li>No element has a [tabindex] value greater than 0
+A value greater than 0 implies an explicit navigation ordering. Although technically valid, this often creates frustrating experiences for users who rely on assistive technologies. [Learn more](https://web.dev/tabindex/?utm_source=lighthouse&utm_medium=devtools).</li>
