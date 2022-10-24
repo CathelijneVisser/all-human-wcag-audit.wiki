@@ -1,3 +1,5 @@
+<h2>Lighthouse check</h2>
+
 ![accessibility](https://user-images.githubusercontent.com/112855711/197495027-8976b666-f590-4962-97e4-538f5a2e3048.png)
 
 
@@ -69,3 +71,5 @@
 
 <li>Heading elements appear in a sequentially-descending order</li>
 <p>-De grootte gaat een een ordelijke manier dit maakt het makelijker om de pagina te navigeren en te begrijpen.</p>
+
+
