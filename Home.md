@@ -6,6 +6,7 @@
 <li>Aria attributes do not match their roles</li>
 <li>Buttons do not have an accessible name</li>
 <li>Img elements do not have alt atributes</li>
+<p>-screen-readers lezen nu hoe een foto is opgeslagen, ipv een alternative text.</p>
 <li>Links do not have a discernible name</li>
 <li>Background and foreground colors do not have a sufficient contrast ratio.</li>
 <li>Heading elements are not in a sequentially-descending order</li>
