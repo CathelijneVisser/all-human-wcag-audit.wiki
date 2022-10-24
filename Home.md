@@ -20,8 +20,6 @@
 <li>Background and foreground colors do not have a sufficient contrast ratio.</li>
 <p><br></p>
 
-<li>Heading elements are not in a sequentially-descending order</li>
-<p><br></p>
 
 
 <h3>Goede dingen:</h3>
