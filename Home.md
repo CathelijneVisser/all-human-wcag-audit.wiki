@@ -16,10 +16,10 @@
 -Dit is optelossen door bij img alt="" toe te voegen en daar een beschrijfing van de foto in te zetten.</p>
 
 <li>Links do not have a discernible name</li>
-<p>-Als je een screen-reader gebruikt weet je niet waar een link je naar toe brengt.<br>-Dit is op te lossen door een alt</p>
+<p>-Als je een screen-reader gebruikt weet je niet waar een link je naar toe brengt.<br>-Dit is op te lossen door een goede link text te schrijven.</p>
 
 <li>Background and foreground colors do not have a sufficient contrast ratio.</li>
-<p><br></p>
+<p>-Er zit niet genoeg contrast tussen de kleuren waardoor text slecht leesbaar word.<br>-Je kan de kleuren aanpassen.</p>
 
 
 
