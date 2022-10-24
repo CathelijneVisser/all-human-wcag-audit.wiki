@@ -1,4 +1,5 @@
-![accessibility](https://user-images.githubusercontent.com/112855711/197487290-1703d435-0e2d-4071-bafb-c0f139d5f4ea.png)
+![accessibility](https://user-images.githubusercontent.com/112855711/197495027-8976b666-f590-4962-97e4-538f5a2e3048.png)
+
 
 <h3>Problemen:</h3>
 
