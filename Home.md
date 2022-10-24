@@ -6,12 +6,12 @@
 <li>Aria attributes do not match their roles</li>
 <p><br></p>
 <li>Buttons do not have an accessible name</li>
-<p><br></p>
+<p>-screen-readers lezen nu "button", hierdoor weet de persoon niet waar een button naar toeverwijst.<br>-Je kunt dit oplossen door in de button alt="" en daar in te zetten waar de knop voor is.</p>
 <li>Img elements do not have alt atributes</li>
 <p>-screen-readers lezen nu hoe een foto is opgeslagen, ipv een alternative text.<br>
 -Dit is optelossen door bij img alt="" toe te voegen en daar een beschrijfing van de foto in te zetten.</p>
 <li>Links do not have a discernible name</li>
-<p><br></p>
+<p>-Als je een screen-reader gebruikt weet je niet waar een link je naar toe brengt.<br>-Dit is op te lossen door een alt</p>
 <li>Background and foreground colors do not have a sufficient contrast ratio.</li>
 <p><br></p>
 <li>Heading elements are not in a sequentially-descending order</li>
