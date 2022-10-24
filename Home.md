@@ -4,26 +4,42 @@
 
 <ul>
 <li>Aria attributes do not match their roles</li>
+<p><br></p>
 <li>Buttons do not have an accessible name</li>
+<p><br></p>
 <li>Img elements do not have alt atributes</li>
 <p>-screen-readers lezen nu hoe een foto is opgeslagen, ipv een alternative text.<br>
 -Dit is optelossen door bij img alt="" toe te voegen en daar een beschrijfing van de foto in te zetten.</p>
 <li>Links do not have a discernible name</li>
+<p><br></p>
 <li>Background and foreground colors do not have a sufficient contrast ratio.</li>
+<p><br></p>
 <li>Heading elements are not in a sequentially-descending order</li>
+<p><br></p>
 
 
 <h3>Goede dingen:</h3>
 <li>[aria-hidden="true"] is not present on the document <body></li>
+<p><br></p>
 <li>[aria-*] attributes have valid values</li>
+<p><br></p>
 <li>[aria-*] attributes are valid and not misspelled</li>
+<p><br></p>
 <li>[user-scalable="no"] is not used in the <meta name="viewport"> element and the [maximum-scale] attribute is not less than 5.</li>
+<p><br></p>
 <li>[aria-hidden="true"] elements do not contain focusable descendents</li>
+<p><br></p>
 <li>The page contains a heading, skip link, or landmark region</li>
+<p><br></p>
 <li>Document has a <title> element</li>
+<p><br></p>
 <li>[id] attributes on active, focusable elements are unique</li>
+<p><br></p>
 <li><html> element has a [lang] attribute</li>
+<p><br></p>
 <li><html> element has a valid value for its [lang] attribute</li>
+<p><br></p>
 <li>Lists contain only <li> elements and script supporting elements (<script> and <template>).</li>
-<li>No element has a [tabindex] value greater than 0
-A value greater than 0 implies an explicit navigation ordering. Although technically valid, this often creates frustrating experiences for users who rely on assistive technologies. [Learn more](https://web.dev/tabindex/?utm_source=lighthouse&utm_medium=devtools).</li>
+<p><br></p>
+<li>No element has a [tabindex] value greater than 0</li>
+<p><br></p>
