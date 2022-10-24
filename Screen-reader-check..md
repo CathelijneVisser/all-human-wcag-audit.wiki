@@ -1,1 +1,1 @@
- jhj
+ De foto's hebben geen alt tekst waardoor screen-readers de file name uit spreken.
